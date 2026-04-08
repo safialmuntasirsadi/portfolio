@@ -1,0 +1,47 @@
+{
+  "admin": {
+    "username": "admin",
+    "password": "$2a$10$nfpncNIVEku42FDJ2oP7peuQ2IRpNZZlrIkeeay0vph/XH/36adBm"
+  },
+  "profile": {
+    "name": "Safial Muntasir",
+    "title": "Agricultural",
+    "subtitle": "student",
+    "badge": "Available for Research Collab",
+    "bio": "dgdfgdfgdfgd",
+    "email": "your.email@example.com",
+    "phone": "+880 1234567890",
+    "location": "Bangladesh",
+    "profileImage": "my photo 2.jpeg"
+  },
+  "stats": {
+    "publications": "15+",
+    "projects": "30+",
+    "experience": "5+"
+  },
+  "about": {
+    "text": "Your about text here...",
+    "image": "my photo 2.jpeg"
+  },
+  "publications": [
+    {
+      "id": "1769156755694",
+      "title": "dgdfg",
+      "journal": "dfgdf",
+      "year": "gdfgdfg",
+      "description": "dfgdfg",
+      "badge": "dgdfdf",
+      "link": ""
+    }
+  ],
+  "achievements": [],
+  "leadership": [],
+  "expertise": [],
+  "gallery": [
+    {
+      "id": "1769156801206",
+      "url": "uploads/gallery/1769156801181-243820951.png",
+      "title": "Screenshot (129).png"
+    }
+  ]
+}

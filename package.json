@@ -1,0 +1,15 @@
+{
+  "name": "portfolio-static",
+  "version": "2.0.0",
+  "description": "Safial Muntasir Sadi - Portfolio Website (Static)",
+  "main": "index.html",
+  "scripts": {
+    "serve": "npx http-server -p 8000"
+  },
+  "keywords": ["portfolio", "static", "agricultural-research"],
+  "author": "Safial Muntasir Sadi",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}

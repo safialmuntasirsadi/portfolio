@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+gem/portfolio/node_modules/
+
+# Testing
+coverage/
+
+# Production
+dist/
+build/
+gem/portfolio/dist/
+
+# Misc
+.DS_Store
+*.pem
+*.zip
+*.log
+*.tmp
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Project specific
+uploads/
+backup_*.zip
+portfolio_complete_dynamic_*.zip
+portfolio-data.json.bak
